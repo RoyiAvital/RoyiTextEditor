@@ -47,6 +47,7 @@
  - [x] `Untitled` file can not be saved. Yet on close it asks for approval to discard.
  - [x] On documents longer than the screen the scroll bar does not appear when the mouse is scrolling all the way up.
  - [x] Mouse dragging for scroll bars is overridden by the resize arrow.
+ - [ ] `Ctrl` + `Delete` does not behave as in VS Code and delete the first character.
 
 ## Performance
 
