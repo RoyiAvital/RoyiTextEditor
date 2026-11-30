@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.6] - 2026-11-30
+
+### Added
+
+- Quarto documents (`.qmd`) open as Markdown, and their chunks (`{python}`,
+  `{python echo=false}`) are highlighted as their language.
+
+### Fixed
+
+- `Ctrl+Delete` deletes as in VS Code: two or more spaces after the caret
+  delete only the spaces (the next word or symbol, such as `=`, went with
+  them), and at a line end it deletes the line break with the next line's
+  indentation (it deleted only the line break).
+- `Ctrl+Backspace` deletes as in VS Code: two or more spaces before the caret
+  delete only the spaces (the word before them went with them).
+
+### Documentation
+
+- A click on a diagram of the book shows it enlarged to the window; a click
+  or Esc closes it.
+- The Command Line page says that Quarto documents are Markdown.
+
 ## [0.6.5] - 2026-11-15
 
 ### Fixed
