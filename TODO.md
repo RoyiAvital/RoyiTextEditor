@@ -10,6 +10,7 @@
  - [x] Make the Right / Down Arrow in _Search Text_ (Replace) larger.
  - [x] Add support for `ini` files with _syntax highlighting_.
  - [x] Add support for `qmd` (Quarto MarkDown) files with _syntax highlighting_.
+ - [x] Add support for `latex` files with _syntax highlighting_ (Code Blocks in MarkDown / Quarto as well).
  - [x] Add support for Text Spelling with support for text and MarkDown. Should be disabled by default.
  - [ ] Add support for Text Spelling for comments in code.
  - [ ] Add support for Code Spelling like VS Code extensions (Will mark `my_verieble` / `myVarieble` with support for `snake_case` and `camelCase`).

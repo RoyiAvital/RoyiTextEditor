@@ -3,7 +3,7 @@
 ## Developer
 
 ```
-# Developer GPT-6 Astra
+# Developer GPT-6.3 Astra
 
 We are developing a Text Editor.  
 A single file, keyboard focused, fast, aesthetic and responsive.
@@ -17,7 +17,7 @@ Your onboarding tasks:
 
 Once you're ready, We'll start adding and reviewing features.
 
-Your model signature: GPT-6 Astra.
+Your model signature: GPT-6.3 Astra.
 Your effort level: Extra High.
 Your context window: 1M.
 ```

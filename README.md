@@ -166,7 +166,7 @@ line at each.
 ### Syntax Highlighting and Code
 
 Code is highlighted with built-in [tree-sitter](https://tree-sitter.github.io)
-grammars: Bash, Batch, C, C#, C++, CSS, Go, HTML, INI, Java, JavaScript, JSON, Julia, Lua,
+grammars: Bash, Batch, C, C#, C++, CSS, Go, HTML, INI, Java, JavaScript, JSON, Julia, LaTeX, Lua,
 Markdown, MATLAB, Octave, PowerShell, Python, Rust, SQL, TOML, TypeScript
 (and TSX), XML and YAML. The language follows the file name (or a `#!` line);
 `.m` files are MATLAB unless they look like Octave. The status line shows it.
@@ -175,6 +175,10 @@ Windows Batch files (`.bat` and `.cmd`) are detected automatically; use
 INI files (`.ini`, `.cfg`, `.inf`, `.editorconfig`, `.gitconfig`,
 `.gitmodules`) highlight sections, keys and comments; their sections are the
 symbols of Go to Symbol.
+LaTeX files (`.tex`, `.latex`, `.ltx`, `.sty`, `.cls`) are detected automatically.
+Use `--syntax latex` or `--syntax tex` to override detection. Markdown and
+Quarto also highlight `latex` and `tex` fences, `{latex}` chunks and raw
+`{=latex}` blocks.
 
 - The window opens at once with plain text; the highlights follow within
   milliseconds. Large files are highlighted around the view first, then

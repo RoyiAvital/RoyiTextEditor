@@ -51,6 +51,7 @@ JSON (`.ipynb` is not detected as JSON), the third measures startup.
 | `javascript` | JavaScript     | `js`, `jsx`, `node`                 |
 | `json`       | JSON           | `jsonc`, `json5`                    |
 | `julia`      | Julia          | `jl`                                |
+| `latex`      | LaTeX          | `tex`                               |
 | `lua`        | Lua            |                                     |
 | `markdown`   | Markdown       | `md`                                |
 | `matlab`     | MATLAB         |                                     |
