@@ -36,6 +36,16 @@
  - [ ] Add _Minify_ for `JavaScript`.
  - [ ] Add _Minify_ for `JSON`.
  - [ ] Add _Minify_ for `XML`.
+ - [ ] Format / Pretty Print JSON.
+ - [ ] Copy the selection as a fenced Markdown code block with the detected language.
+ - [ ] Paste a URL over selected text as a Markdown link: `[selected text](URL)`.
+ - [ ] Copy the selection as HTML with syntax highlighting.
+ - [ ] Transform the selection to UPPERCASE, lowercase or Title Case.
+ - [ ] Transform the selection to `camelCase`, `PascalCase`, `snake_case` or `kebab-case`.
+ - [ ] Trim trailing whitespace.
+ - [ ] Convert indentation between tabs and spaces.
+ - [ ] Convert line endings between LF and CRLF.
+ - [ ] Recall search and replacement history with `Up` / `Down` in each field (current session only).
 
 ## Changes
 
